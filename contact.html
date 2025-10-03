@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Contact Us - Art & Craft</title>
+    <style>
+      body {
+        font-family: "Segoe UI", sans-serif;
+        background-color: #fffaf0;
+        color: #333;
+        margin: 0;
+        padding: 0;
+      }
+
+      header {
+        background-color: #f6c89f;
+        color: #4b2e2e;
+        text-align: center;
+        padding: 20px;
+        border-bottom: 4px solid #e27d60;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: #4b2e2e;
+        margin: 0 10px;
+        font-weight: bold;
+      }
+
+      nav a:hover {
+        color: #d96459;
+      }
+
+      main {
+        background-color: #ffffff;
+        margin: 30px auto;
+        padding: 30px;
+        max-width: 600px;
+        border: 2px solid #f3bda1;
+        border-radius: 10px;
+        box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      h2 {
+        color: #5c3c3c;
+        text-align: center;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+        color: #333;
+      }
+
+      input[type="text"],
+      input[type="email"],
+      select,
+      textarea {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 20px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        box-sizing: border-box;
+        font-size: 14px;
+      }
+
+      input[type="submit"] {
+        background-color: #e27d60;
+        color: white;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 16px;
+        display: block;
+        width: 100%;
+      }
+
+      input[type="submit"]:hover {
+        background-color: #cf6a4c;
+      }
+
+      footer {
+        background-color: #f6c89f;
+        color: #4b2e2e;
+        text-align: center;
+        padding: 15px;
+        margin-top: 40px;
+        border-top: 4px solid #e27d60;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Contact Us</h1>
+      <nav>
+        <a href="index.html">Home</a> |
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <h2>Get in Touch or Join a Workshop</h2>
+      <form action="#" method="post">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="service">What are you interested in?</label>
+        <select id="service" name="service" required>
+          <option value="">-- Please choose an option --</option>
+          <option value="workshop">Join a Workshop</option>
+          <option value="custom">Request a Custom Craft</option>
+          <option value="kits">Buy a Craft Kit</option>
+          <option value="collab">Collaboration or Event</option>
+          <option value="other">Other</option>
+        </select>
+
+        <label for="message">Message:</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="5"
+          placeholder="Write your message here..."
+          required
+        ></textarea>
+
+        <input type="submit" value="Submit" />
+      </form>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Art & Craft Studio. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
